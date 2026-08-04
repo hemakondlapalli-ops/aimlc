@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        form {
+            width: 60%;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            width: 120px;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        ol, ul {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form>
+
+<table>
+
+<tr>
+    <td>First Name</td>
+    <td><input type="text" name="fname" required></td>
+</tr>
+
+<tr>
+    <td>Middle Name</td>
+    <td><input type="text" name="mname"></td>
+</tr>
+
+<tr>
+    <td>Last Name</td>
+    <td><input type="text" name="lname" required></td>
+</tr>
+
+<tr>
+    <td>Gender</td>
+    <td>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+    </td>
+</tr>
+
+<tr>
+    <td>Mobile Number</td>
+    <td><input type="tel" name="mobile" maxlength="10"></td>
+</tr>
+
+<tr>
+    <td>Email ID</td>
+    <td><input type="email" name="email"></td>
+</tr>
+
+<tr>
+    <td>Date of Birth</td>
+    <td><input type="date" name="dob"></td>
+</tr>
+
+<tr>
+    <td>Branch</td>
+    <td>
+        <select name="branch">
+            <option>Select Branch</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+            <option>IT</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Select Courses</td>
+    <td>
+        <input type="checkbox"> HTML<br>
+        <input type="checkbox"> CSS<br>
+        <input type="checkbox"> JavaScript<br>
+        <input type="checkbox"> Python<br>
+        <input type="checkbox"> Java
+    </td>
+</tr>
+
+<tr>
+    <td>Year</td>
+    <td>
+        <select>
+            <option>Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Selection</td>
+    <td>
+        <select>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Description</td>
+    <td>
+        <textarea rows="5" cols="30" placeholder="Enter your description here"></textarea>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2">
+        <h3>Ordered List (Courses)</h3>
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+        </ol>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2">
+        <h3>Unordered List (Branches)</h3>
+        <ul>
+            <li>CSE</li>
+            <li>ECE</li>
+            <li>EEE</li>
+            <li>Mechanical</li>
+            <li>Civil</li>
+        </ul>
+    </td>
+</tr>
+
+<tr>
+    <td>Hyperlink</td>
+    <td>
+        <a href="https://www.google.com" target="_blank">
+            Visit Google
+        </a>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2" align="center">
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+    </td>
+</tr>
+
+</table>
+
+</form>
+
+</body>
+</html>
